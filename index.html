@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SAVE Is Ending — Compare Your New Student Loan Repayment Options (2026 Calculator)</title>
+<meta name="description" content="The SAVE plan is ending and millions of borrowers have 90 days to choose a new repayment plan. Compare IBR, RAP and Standard payments side by side with this free 2026 calculator.">
+<link rel="canonical" href="https://www.example.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SAVE Is Ending — Which Repayment Plan Should You Pick?">
+<meta property="og:description" content="Free 2026 calculator: compare IBR, RAP and Standard repayment side by side in under 2 minutes.">
+<meta property="og:url" content="https://www.example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "SAVE Exit Planner",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "description": "Compare post-SAVE federal student loan repayment options: IBR, RAP and Standard plans, using 2026 HHS poverty guidelines and OBBBA RAP rules."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What happened to the SAVE plan?",
+      "acceptedAnswer": { "@type": "Answer", "text": "The Saving on a Valuable Education (SAVE) plan has been terminated following court rulings and legislation. The Department of Education notified roughly 7 million enrolled borrowers in mid-2026 that they have about 90 days to select a different repayment plan. Remaining options include Income-Based Repayment (IBR), the new Repayment Assistance Plan (RAP), and Standard plans." }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the Repayment Assistance Plan (RAP)?",
+      "acceptedAnswer": { "@type": "Answer", "text": "RAP is the new income-driven plan created by the One Big Beautiful Bill Act, launched July 1, 2026. Payments are 1% to 10% of your adjusted gross income depending on income bracket (not discretionary income), with a $50 monthly reduction per dependent and a $10 minimum payment. Unpaid monthly interest is waived, and any remaining balance is forgiven after 360 on-time payments (30 years)." }
+    },
+    {
+      "@type": "Question",
+      "name": "How is my IBR payment calculated in 2026?",
+      "acceptedAnswer": { "@type": "Answer", "text": "IBR payments are 10% of discretionary income if you were a new borrower on or after July 1, 2014 (15% for older loans). Discretionary income is your AGI minus 150% of the HHS poverty guideline for your family size. For a single borrower in the contiguous states, 150% of the 2026 guideline is $23,940. IBR payments are capped at what you would pay on the 10-year Standard plan, and remaining balances are forgiven after 20 or 25 years." }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens if I miss the 90-day deadline to choose a plan?",
+      "acceptedAnswer": { "@type": "Answer", "text": "According to Department of Education notices reported in 2026, borrowers who do not actively choose a new plan within the deadline risk being moved to a default plan, which may be the Standard plan with substantially higher payments. Check your loan servicer account and studentaid.gov for your exact deadline, since dates can vary by borrower." }
+    },
+    {
+      "@type": "Question",
+      "name": "Will my forgiven balance be taxed?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Possibly. The American Rescue Plan provision making student loan forgiveness tax-free expired at the end of 2025. Balances forgiven under IBR or RAP after 2025 may be treated as taxable income in the year of forgiveness, unless Congress extends the exemption. Public Service Loan Forgiveness remains tax-free federally." }
+    },
+    {
+      "@type": "Question",
+      "name": "Does this apply to private student loans?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. IBR, RAP, Standard and forgiveness programs apply only to federal student loans. Private student loans are governed by your loan contract; contact your lender about repayment or refinancing options." }
+    }
+  ]
+}
+</script>
+<style>
+  :root {
+    --ink: #1e293b; --muted: #64748b; --line: #e2e8f0;
+    --brand: #1d4ed8; --brand-dark: #1e3a8a; --accent: #059669;
+    --warn-bg: #fffbeb; --warn-line: #f59e0b;
+    --card-bg: #ffffff; --page-bg: #f8fafc;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+         color: var(--ink); background: var(--page-bg); line-height: 1.6; }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 16px; }
+
+  header.hero { background: linear-gradient(135deg, var(--brand-dark), var(--brand)); color: #fff; padding: 48px 0 40px; }
+  header.hero h1 { font-size: clamp(26px, 4.5vw, 40px); line-height: 1.2; max-width: 20ch; }
+  header.hero p.sub { margin-top: 12px; font-size: 17px; opacity: .92; max-width: 60ch; }
+  .deadline { display: inline-block; margin-top: 18px; background: rgba(255,255,255,.14);
+              border: 1px solid rgba(255,255,255,.35); border-radius: 8px; padding: 8px 14px; font-size: 14px; }
+
+  main { padding: 32px 0 56px; }
+  section.panel { background: var(--card-bg); border: 1px solid var(--line); border-radius: 14px;
+                  padding: 24px; margin-bottom: 24px; box-shadow: 0 1px 2px rgba(15,23,42,.04); }
+  h2 { font-size: 22px; margin-bottom: 6px; }
+  h3 { font-size: 17px; margin-bottom: 4px; }
+  .hint { color: var(--muted); font-size: 13.5px; margin-bottom: 16px; }
+
+  form .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+  form .grid > div { display: grid; grid-template-rows: 1fr auto; gap: 5px; }
+  form .grid > div label { align-self: start; }
+  label { display: block; font-size: 14px; font-weight: 600; }
+  label span.sub { display: block; font-weight: 400; color: var(--muted); font-size: 12.5px; }
+  input, select { width: 100%; height: 48px; padding: 11px 12px; border: 1px solid #cbd5e1; border-radius: 8px;
+                  font-size: 16px; color: var(--ink); background: #fff; }
+  select { -webkit-appearance: none; appearance: none; padding-right: 34px;
+           background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%2364748b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+           background-repeat: no-repeat; background-position: right 12px center; background-size: 11px; }
+  input:focus, select:focus { outline: 2px solid var(--brand); outline-offset: 1px; border-color: var(--brand); }
+  button.cta { margin-top: 20px; width: 100%; padding: 14px; font-size: 17px; font-weight: 700;
+               color: #fff; background: var(--brand); border: none; border-radius: 10px; cursor: pointer; }
+  button.cta:hover { background: var(--brand-dark); }
+
+  #results { display: none; }
+  .verdict { background: var(--warn-bg); border: 1px solid var(--warn-line); border-radius: 10px;
+             padding: 14px 16px; margin-bottom: 20px; font-size: 15px; }
+  .cards { display: grid; grid-template-columns: 1fr; gap: 16px; }
+  @media (min-width: 760px) { .cards { grid-template-columns: repeat(3, 1fr); } }
+  .plan { border: 1px solid var(--line); border-radius: 12px; padding: 20px; background: #fff; position: relative; }
+  .plan.best { border: 2px solid var(--accent); }
+  .badge { position: absolute; top: -11px; left: 16px; background: var(--accent); color: #fff;
+           font-size: 11.5px; font-weight: 700; padding: 3px 10px; border-radius: 999px; letter-spacing: .04em; }
+  .plan .pay { font-size: 32px; font-weight: 800; margin: 8px 0 2px; }
+  .plan .per { color: var(--muted); font-size: 13px; }
+  .plan dl { margin-top: 14px; font-size: 14px; }
+  .plan dl div { display: flex; justify-content: space-between; padding: 5px 0; border-top: 1px dashed var(--line); }
+  .plan dt { color: var(--muted); }
+  .plan dd { font-weight: 600; text-align: right; }
+  .plan .note { margin-top: 12px; font-size: 12.5px; color: var(--muted); }
+
+  .src-list li { margin-bottom: 8px; font-size: 14px; }
+  .src-list a { color: var(--brand); }
+  details { border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; margin-bottom: 10px; background: #fff; }
+  summary { font-weight: 600; font-size: 15px; cursor: pointer; }
+  details p { margin-top: 10px; font-size: 14.5px; color: #334155; }
+  .disclaimer { font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 16px; margin-top: 8px; }
+  footer.site { border-top: 1px solid var(--line); padding: 24px 0 40px; color: var(--muted); font-size: 13.5px; }
+  footer.site a { color: var(--muted); margin-right: 16px; }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>SAVE is ending. Which repayment plan should you pick?</h1>
+    <p class="sub">Around 7 million borrowers were told in 2026 to leave the SAVE plan and choose a new option, most within about 90 days. Compare your estimated payments under IBR, the new RAP plan, and Standard repayment — side by side, in under two minutes.</p>
+    <span class="deadline">⏳ Your servicer notice includes your personal deadline — check studentaid.gov</span>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="panel" id="calculator" aria-label="Repayment comparison calculator">
+    <h2>Compare your options</h2>
+    <p class="hint">Estimates for <strong>federal</strong> loans only, using 2026 HHS poverty guidelines and the RAP rules effective July 1, 2026. Everything stays in your browser — nothing is uploaded.</p>
+    <form id="calcForm">
+      <div class="grid">
+        <div>
+          <label for="balance">Federal loan balance <span class="sub">Total you owe today</span></label>
+          <input type="number" id="balance" min="0" step="100" value="37000" required inputmode="decimal">
+        </div>
+        <div>
+          <label for="rate">Weighted interest rate (%) <span class="sub">Average across your loans — find it at studentaid.gov</span></label>
+          <input type="number" id="rate" min="0" max="15" step="0.01" value="6.5" required inputmode="decimal">
+        </div>
+        <div>
+          <label for="agi">Annual income (AGI, $) <span class="sub">From your last tax return; combined if married filing jointly</span></label>
+          <input type="number" id="agi" min="0" step="500" value="55000" required inputmode="decimal">
+        </div>
+        <div>
+          <label for="family">Family size <span class="sub">You + your dependents</span></label>
+          <input type="number" id="family" min="1" max="20" step="1" value="1" required inputmode="numeric">
+        </div>
+        <div>
+          <label for="region">State <span class="sub">Poverty guidelines differ for AK / HI</span></label>
+          <select id="region">
+            <option value="48" selected>Contiguous 48 states / DC</option>
+            <option value="AK">Alaska</option>
+            <option value="HI">Hawaii</option>
+          </select>
+        </div>
+        <div>
+          <label for="borrower">First federal loan <span class="sub">Sets your IBR terms (10% vs 15%)</span></label>
+          <select id="borrower">
+            <option value="new" selected>On or after July 1, 2014</option>
+            <option value="old">Before July 1, 2014</option>
+          </select>
+        </div>
+      </div>
+      <button type="submit" class="cta">Compare my plans →</button>
+    </form>
+  </section>
+
+  <section id="results" aria-live="polite">
+    <div class="verdict" id="verdict"></div>
+    <div class="cards" id="cards"></div>
+    <p class="disclaimer">
+      Assumes your income and family size stay constant for illustration. IDR payments are recertified annually, and your real totals will differ as income, poverty guidelines, and rules change. RAP totals include the interest-waiver benefit but not future income growth.
+    </p>
+  </section>
+
+  <section class="panel">
+    <h2>How the math works</h2>
+    <p class="hint">All three are shown so you can see the trade-off between monthly relief and total cost.</p>
+    <details open>
+      <summary>Income-Based Repayment (IBR)</summary>
+      <p>10% of discretionary income if your first loan was on/after July 1, 2014 (otherwise 15%). Discretionary income = AGI − 150% × HHS poverty guideline. For a single borrower in the contiguous states, 150% of the 2026 guideline ($15,960) is $23,940. Payments are capped at the 10-year Standard amount; forgiveness after 20 years (new borrowers) or 25 years.</p>
+    </details>
+    <details>
+      <summary>Repayment Assistance Plan (RAP) — new July 1, 2026</summary>
+      <p>1%–10% of your <em>entire</em> AGI by $10,000 bracket, minus $50/month per dependent, with a $10 minimum even at the lowest incomes. Unpaid monthly interest is waived so your balance cannot grow if you pay on time. Forgiveness after 360 on-time payments (30 years).</p>
+    </details>
+    <details>
+      <summary>Standard (10-year)</summary>
+      <p>Classic fixed amortization: the same payment every month for 120 months. Highest monthly cost, lowest total interest, no forgiveness needed. Note: loans first disbursed on/after July 1, 2026 use a new tiered Standard schedule of 10–25 years by balance.</p>
+    </details>
+  </section>
+
+  <section class="panel">
+    <h2>Frequently asked questions</h2>
+    <details><summary>What happened to the SAVE plan?</summary><p>SAVE was terminated following court rulings and 2025–2026 legislation. The Department of Education notified roughly 7 million enrollees in mid-2026 to pick another plan within about 90 days.</p></details>
+    <details><summary>What are my main choices now?</summary><p>IBR, the new RAP plan, or a Standard plan. PAYE and ICR are being phased out for new enrollees; most borrowers leaving SAVE will realistically weigh IBR against RAP.</p></details>
+    <details><summary>Which plan has the lowest monthly payment?</summary><p>It depends on your income and family size — that is exactly what the calculator above shows. Try it: for many middle incomes RAP comes out lower; below roughly 150% of the poverty line IBR can be $0, which RAP never goes below $10.</p></details>
+    <details><summary>What if I miss my deadline?</summary><p>Reported guidance says non-responders risk being placed on a default (Standard) plan with much higher payments. Confirm your specific date in your servicer account or at studentaid.gov.</p></details>
+    <details><summary>Will forgiven amounts be taxed?</summary><p>Maybe. The federal tax-free treatment of forgiven student debt expired at the end of 2025. Balances forgiven under IBR or RAP may be taxable income when forgiven unless Congress acts. PSLF remains federally tax-free.</p></details>
+    <details><summary>Does any of this cover private loans?</summary><p>No — these plans are for federal loans only. For private loans, ask your lender about hardship options or compare refinancing.</p></details>
+  </section>
+
+  <section class="panel">
+    <h2>Sources &amp; methodology</h2>
+    <p class="hint">We link primary sources so you can verify every number. Last reviewed: July 2026.</p>
+    <ul class="src-list">
+      <li><a href="https://studentaid.gov/" rel="noopener">Federal Student Aid</a> — your actual balances, rates and plan eligibility.</li>
+      <li><a href="https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines" rel="noopener">HHS/ASPE poverty guidelines</a> — 2026 values used in IBR discretionary-income math.</li>
+      <li><a href="https://www.savingforcollege.com/article/student-loan-repayment-assistance-plan-rap" rel="noopener">Saving for College: RAP explained</a> — worked examples of the 1%–10% AGI brackets.</li>
+      <li><a href="https://edtrust.org/blog/how-the-repayment-assistance-plan-rap-works/" rel="noopener">EdTrust: How RAP works</a> — $10 minimum, $50 dependent credit, 30-year forgiveness.</li>
+      <li><a href="https://www.theguardian.com/us-news/2026/jul/01/trump-biden-student-loan-save-plan" rel="noopener">The Guardian (Jul 2026)</a> — SAVE termination and the 90-day switch window.</li>
+    </ul>
+    <p class="disclaimer"><strong>Disclaimer:</strong> This is an independent, unofficial estimator for education only — not financial, tax, or legal advice. Rules are changing quickly in 2026; always confirm decisions with your loan servicer and the official Loan Simulator at studentaid.gov before you switch plans.</p>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <strong>SAVE Exit Planner</strong> — a free, independent comparison tool.<br><br>
+    <a href="#">About</a><a href="#">Methodology</a><a href="#">Privacy</a><a href="#">Contact</a>
+  </div>
+</footer>
+
+<script src="engine.js"></script>
+<script>
+(function () {
+  'use strict';
+  var fmt = function (n) { return '$' + Math.round(n).toLocaleString('en-US'); };
+
+  function planCard(plan, title, paySuffix, rows, notes, isBest) {
+    var rowsHtml = rows.map(function (r) {
+      return '<div><dt>' + r[0] + '</dt><dd>' + r[1] + '</dd></div>';
+    }).join('');
+    var notesHtml = notes.map(function (n) { return '<p class="note">• ' + n + '</p>'; }).join('');
+    return '<div class="plan' + (isBest ? ' best' : '') + '">' +
+      (isBest ? '<span class="badge">LOWEST MONTHLY</span>' : '') +
+      '<h3>' + title + '</h3>' +
+      '<div class="pay">' + fmt(plan.monthly) + '<span class="per">/mo ' + paySuffix + '</span></div>' +
+      '<dl>' + rowsHtml + '</dl>' + notesHtml + '</div>';
+  }
+
+  document.getElementById('calcForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var input = {
+      balance: +document.getElementById('balance').value,
+      annualRatePct: +document.getElementById('rate').value,
+      agi: +document.getElementById('agi').value,
+      familySize: +document.getElementById('family').value,
+      region: document.getElementById('region').value,
+      newBorrower2014: document.getElementById('borrower').value === 'new'
+    };
+    var r = SLA.comparePlans(input);
+    var plans = [r.standard, r.ibr, r.rap];
+    var best = plans.reduce(function (a, b) { return a.monthly <= b.monthly ? a : b; });
+
+    var nameMap = { standard: 'Standard 10-Year', ibr: 'IBR', rap: 'RAP' };
+    var v = document.getElementById('verdict');
+    v.innerHTML = '<strong>' + nameMap[best.id] + ' gives the lowest estimated monthly payment at ' +
+      fmt(best.monthly) + '/mo.</strong> ' +
+      (best.id === 'standard'
+        ? 'It is also the fastest way out of debt — but if that payment would strain your budget, compare the income-driven options below.'
+        : 'Remember the trade-off: lower monthly payments stretch repayment to ' + best.years +
+          ' years and may raise your total cost. Standard costs more per month but far less overall.');
+
+    var cards = [];
+    cards.push(planCard(r.standard, 'Standard 10-Year', 'fixed', [
+      ['Payoff time', '10 years'],
+      ['Est. total paid', fmt(r.standard.totalPaid)],
+      ['Forgiveness', 'None needed']
+    ], ['Highest monthly cost, lowest lifetime interest.'], best.id === 'standard'));
+
+    cards.push(planCard(r.ibr, 'IBR (' + r.ibr.version + ')', (r.ibr.monthly === 0 ? '— you qualify for $0' : 'recertified yearly'), [
+      ['Forgiveness after', r.ibr.years + ' years'],
+      ['Est. total paid*', fmt(r.ibr.totalPaid)],
+      ['Capped at Standard?', r.ibr.cappedAtStandard ? 'Yes' : 'No']
+    ], [
+      'Based on discretionary income: ' + fmt(r.meta.discretionaryIncome) + '/yr.',
+      'Any forgiven balance may be taxable after 2025.'
+    ], best.id === 'ibr'));
+
+    cards.push(planCard(r.rap, 'RAP (new · Jul 2026)', 'recertified yearly', [
+      ['% of AGI charged', r.rap.percentOfAGI > 0 ? r.rap.percentOfAGI + '%' : '— (flat $10)'],
+      ['Forgiveness after', '30 years'],
+      ['Est. total paid*', fmt(r.rap.totalPaid)]
+    ], [
+      'Includes $10 minimum and $50/mo credit × ' + r.meta.dependents + ' dependent(s).',
+      'Unpaid monthly interest is waived — balance can’t balloon if you pay on time.'
+    ], best.id === 'rap'));
+
+    document.getElementById('cards').innerHTML = cards.join('');
+    var res = document.getElementById('results');
+    res.style.display = 'block';
+    res.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+})();
+</script>
+</body>
+</html>
