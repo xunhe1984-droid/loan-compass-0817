@@ -1,4 +1,4 @@
-# SAVE Exit Planner — 学生贷款还款方案对比工具站（原型）
+# Loan Compass — 学生贷款还款方案对比工具站（loancompass.cc）
 
 针对 2026 年 7 月 SAVE 计划终结、约 700 万借款人需 90 天内换方案的需求窗口做的英文工具站原型。
 纯静态（HTML + 原生 JS），无构建步骤、无外部依赖，任何静态托管都能跑。
@@ -10,7 +10,7 @@
 | `index.html` | 主页面：计算器 UI + SEO 结构（meta / OG / FAQPage + WebApplication JSON-LD） |
 | `engine.js` | 计算引擎（纯函数）：Standard / IBR / RAP 三方案，已按 2026 年规则核实 |
 | `test.js` | 引擎测试：`node test.js`，20 项检查（RAP 数值与 SavingForCollege 官方样例逐点核对） |
-| `sitemap.xml` / `robots.txt` | 收录用，上线前把 `example.com` 换成真实域名 |
+| `sitemap.xml` / `robots.txt` | 收录用，已绑定域名 `loancompass.cc` |
 
 ## 计算规则来源（2026 年 7 月核实）
 
@@ -21,7 +21,7 @@
 
 ## 上线步骤
 
-1. 改域名：全局替换 `https://www.example.com/`（index.html canonical/OG、sitemap.xml、robots.txt）
+1. 域名：`loancompass.cc`（index.html canonical/OG、sitemap.xml、robots.txt 已更新）
 2. 部署：把整个文件夹拖到 Netlify Drop / Cloudflare Pages / Vercel / GitHub Pages 任意一个
 3. 到 Google Search Console 验证域名 → 提交 sitemap.xml → 请求索引
 4. 到 Bing Webmaster Tools 同样提交（顺手，成本低）
